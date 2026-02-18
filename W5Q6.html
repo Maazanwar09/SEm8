@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+    <script>
+        function showWelcome() {
+            var name = document.getElementById("name").value;
+            document.getElementById("message").innerHTML = "Welcome " + name;
+        }
+
+        function resetName() {
+            document.getElementById("name").value = "Maaz";
+            document.getElementById("message").innerHTML = "";
+        }
+    </script>
+</head>
+<body>
+< frameset = ""
+    <h2>Enter Your Name</h2>
+
+    
+    <input type="text" id="name" value="Maaz">
+
+    <br><br>
+
+   
+    <button onclick="showWelcome()">Enter</button>
+    <button onclick="resetName()">Reset</button>
+
+    <br><br>
+
+    
+    <h3 id="message"></h3>
+
+</body>
+</html>
